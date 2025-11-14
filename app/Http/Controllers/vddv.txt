@@ -1,0 +1,13 @@
+
+
+
+public function create(Request $request)
+{
+    $produkId = $request->produk; // dari route
+    $produk = Produk::findOrFail($produkId);
+
+    // Ambil seller dari produk
+    $sellerName = $produk->ditambahkan_oleh;
+
+    return view('transaksi.create', compact('produk', 'sellerName'));
+}

@@ -1,0 +1,13 @@
+.confetti {
+    position: absolute;
+    top: -10px;
+    animation: fall linear forwards;
+    z-index: 1000;
+    border-radius: 2px;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
